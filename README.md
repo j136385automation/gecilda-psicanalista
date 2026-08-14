@@ -25,6 +25,17 @@ npm run lint
 npm test
 ```
 
+## Deploy no Cloudflare Workers
+
+O projeto usa Vinext e publica o Worker gerado em `dist/server`, com os arquivos
+estáticos em `dist/client`. Em Workers Builds, mantenha:
+
+- comando de build: `npm run build`;
+- comando de deploy: `npx wrangler deploy`.
+
+O arquivo `wrangler.jsonc` da raiz aponta diretamente para esses artefatos. Este
+projeto não usa o adaptador OpenNext.
+
 ## Conteúdo a confirmar antes do domínio definitivo
 
 - formação, filiações e registros profissionais que possam ser publicados;
