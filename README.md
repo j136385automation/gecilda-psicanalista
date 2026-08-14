@@ -34,7 +34,9 @@ estáticos em `dist/client`. Em Workers Builds, mantenha:
 - comando de deploy: `npx wrangler deploy`.
 
 O arquivo `wrangler.jsonc` da raiz aponta diretamente para esses artefatos. Este
-projeto não usa o adaptador OpenNext.
+projeto não usa o adaptador OpenNext. Para projetos antigos configurados apenas
+com o comando de deploy padrão, o `postinstall` detecta `WORKERS_CI=1` e gera o
+artefato antes do Wrangler; instalações locais não executam esse build adicional.
 
 ## Conteúdo a confirmar antes do domínio definitivo
 
